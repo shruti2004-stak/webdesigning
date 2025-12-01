@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Input</title>
+    <link rel="stylesheet" href="PageLayout1.css">
+</head>
+<body>
+    <header>
+        <h1>User Input</h1>
+        <h2>The &lt;form&gt; Element</h2>
+        <h3>Attributes of the &lt;form&gt; Element</h3>
+    </header>
+    <main><h3>Registration</h3>
+        <form action="UserReg.php" target="_blank">
+        <fieldset><legend>User Registration</legend>
+            <label for="userN">Name: <input type="text" name="userN" id="userN"></label>
+            <br><br>
+            <label for="mobNo">Mobile: <input type="number" name="mobNo" id="mobNo"></label>
+            <br><br>
+            <label for="emailID">E-Mail ID: <input type="email" name="emailID" id="emailID">
+                </label><br><br>
+            <label for="passW">Password: <input type="password" name="passW" id="passW"></label>
+            <br><br>
+            <label for="conPW">Confirm Password: <input type="password" name="conPW" id="conPW">
+                </label><br><br>
+            <input type="submit" value="Register">
+        </fieldset></form>
+    </main>
+    <footer>
+        <h3>User Inputs</h3>
+        <p>&copy; Copyright Protected: 2025-2026</p>
+    </footer>
+</body>
+</html>
+
+File 2: CSS File:
+body {
+    background-color: beige;
+}
+header, footer {
+    width: 80%;
+    margin: auto;
+    background-color: blanchedalmond;
+    padding: 20px;
+    text-align: center;
+    color: brown;
+}
+main {
+    background-color: bisque;
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
